@@ -1,1 +1,4 @@
-Welcome to the drrrbot wiki!
+##目录
+###功能简介
+###指令详解
+###后记
